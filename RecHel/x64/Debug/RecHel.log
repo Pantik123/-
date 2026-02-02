@@ -1,0 +1,9 @@
+﻿  main.cpp
+e:\c++\rechel\rechel\main.h(1022): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1098): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1100): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+e:\c++\rechel\rechel\main.h(1101): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+e:\c++\rechel\rechel\main.h(1109): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1110): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+  main.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  RecHel.vcxproj -> E:\C++\RecHel\x64\Debug\RecHel.exe

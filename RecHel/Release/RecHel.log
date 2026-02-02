@@ -1,0 +1,9 @@
+﻿  main.cpp
+e:\c++\rechel\rechel\main.h(1005): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1081): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1083): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+e:\c++\rechel\rechel\main.h(1084): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+e:\c++\rechel\rechel\main.h(1092): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1093): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+  .NETFramework,Version=v4.6.1.AssemblyAttributes.cpp
+  RecHel.vcxproj -> E:\C++\RecHel\Release\RecHel.exe

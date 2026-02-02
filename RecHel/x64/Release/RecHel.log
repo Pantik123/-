@@ -1,0 +1,8 @@
+﻿  main.cpp
+e:\c++\rechel\rechel\main.h(1037): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1113): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1115): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+e:\c++\rechel\rechel\main.h(1116): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+e:\c++\rechel\rechel\main.h(1124): warning C4244: '-=': conversion from 'float' to 'int', possible loss of data
+e:\c++\rechel\rechel\main.h(1125): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+  RecHel.vcxproj -> E:\C++\RecHel\x64\Release\RecHel.exe
